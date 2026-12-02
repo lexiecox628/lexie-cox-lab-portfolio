@@ -1,14 +1,15 @@
-# L11- Snap Fit Design for SLA Printing
+# L11- RC2 Sliding Fit Design and Verification
 
 ## Objective
 
-In this lab we are suppose to create a design with a snap fit using the SLA printer
+In this lab we are suppose to create a design with a sliding fit using the SLA printer
 
 ## Research and Modeling Principles
 
-On this project, I used a cantilever snap fit, which must withstand temporary elastic strain to lock securely into a snug spot. To take the parts apart, the beam has to bend and strain once again to release. Because of this, cantilever beams require the right ratios of length, width, and thickness so they do not snap during assembly or disassembly.
+RC 2 sliding fits have more clearance than a RC 1 sliding fit. It allows smooth sliding without much room for it to  move around. Usually they are seen with a hole and shaft but it can be used in many different ways such as a container with a lid. These fits are not meant for continuous high speed rotations but for more in and out motions such as a piston. The clearance I went with for my design was +0.00025 and -0.00055. I chose this clearance because I felt it would leave me with enough room to move it around but stay in place when needed. 
 
-Since SLA resin is much more brittle than the PLA we used previously, it does not bend as easily and is stiffer to move. Keeping this material difference in mind is critical so the beam does not exceed its elastic limit and fracture. To account for the lower flexibility of SLA, I need to design the cantilever beam to be longer and thinner, allowing it to deflect enough to clear the catch without breaking or permanently deforming.
+Some real life uses of a RC 2 sliding fit are hydraulic and pneumatic valves and pistons. These have to have a tight seal so no fluid or air passes through but has to have enough clearance to slide smoothly. Another example is guide pins, and alignment blocks in machines where these parts have to constantly be accurate for machines to run smoothly but also slide in and out repeatedly without any room for error. RC 2 sliding fits are very important and are in so many different machines. 
+
 
 
 ## CAD Design
