@@ -75,6 +75,29 @@ I tested my design in PreForm and realized that I had over 20 mL of resin used s
 
 ## Preprocessing and 3D Printing
 
+<img width="1917" height="907" alt="9f8ca355-6d65-43a7-84a4-18710f6f2b39" src="https://github.com/user-attachments/assets/937f8ab1-9fb5-43f8-a8f0-5005e8edd645" />
+
+Once again we had to print in a group, this was all of the parts on one plate. The orientation shown above and settings were all given from the one click setup feature. Layer height was .05 mm. SLA printing Results in an isotropic part because it does not have the gaps between layers as shown in FDM printing.
+
+<img width="543" height="364" alt="76183238-d275-45d1-882f-a11380868264" src="https://github.com/user-attachments/assets/4af8d565-099c-48e9-a0fd-bededd8d502d" />
+
+This is what the parts looked like inside the SLA printer after it was done. 
+
+<img width="499" height="349" alt="cafcbb0b-48b3-4c79-9f81-d10f0d3c2be2" src="https://github.com/user-attachments/assets/50aa6eed-ed20-4b89-b2ec-4707da107206" />
+
+Then the parts had to go into the alcohol bath.
+
+<img width="484" height="263" alt="9912c49f-f4f8-4da5-b3e4-ab06de26614c" src="https://github.com/user-attachments/assets/1304d220-ce3b-4a27-8f1d-97310b1be3fc" />
+
+Finally they were cured and the supports were taken off. 
+
+## Final Fit
+
+In the final fit I found that the arms were the perfect length and width that deformed enough to go over the sides but then went back into place in the slots. However the slots were a little too big and the lid would slide slightly.
 
 ## Communicate
+
+In this assignment I learned that SLA material does not bend as much as when using the FDM printers. I had to make sure that my arms were the correct thickness to deform but not break. 
+
+Overall this assignment took around 4 hours. 
 
